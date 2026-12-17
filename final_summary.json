@@ -1,0 +1,17 @@
+{
+  "final_regression_model": "SVM (SVR)",
+  "final_params": "{'C': 0.1, 'epsilon': 0.01, 'gamma': 0.5}",
+  "test_R2": 0.07492048300807985,
+  "test_RMSE": 0.19432401837322352,
+  "test_MAE": 0.15837581228309708,
+  "best_classifier_secondary": "KNN",
+  "class_cut_points": [
+    0.20163074,
+    0.27795665
+  ],
+  "class_names": [
+    "Low",
+    "Medium",
+    "High"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "u1": {
+    "order": 0,
+    "label": "Top temperature",
+    "unit": "\u00b0C",
+    "scaled_min": 0.0,
+    "scaled_max": 1.0,
+    "train_min_clipped": 0.0,
+    "train_max_clipped": 1.0
+  },
+  "u2": {
+    "order": 1,
+    "label": "Top pressure",
+    "unit": "kg/cm\u00b2",
+    "scaled_min": 0.0,
+    "scaled_max": 1.0,
+    "train_min_clipped": 0.0,
+    "train_max_clipped": 1.0
+  },
+  "u3": {
+    "order": 2,
+    "label": "Reflux flow",
+    "unit": "m\u00b3/h",
+    "scaled_min": 0.0,
+    "scaled_max": 1.0,
+    "train_min_clipped": 0.0,
+    "train_max_clipped": 1.0
+  },
+  "u4": {
+    "order": 3,
+    "label": "Flow to next process",
+    "unit": "m\u00b3/h",
+    "scaled_min": 0.0,
+    "scaled_max": 1.0,
+    "train_min_clipped": 0.0,
+    "train_max_clipped": 1.0
+  },
+  "u5": {
+    "order": 4,
+    "label": "6th tray temperature",
+    "unit": "\u00b0C",
+    "scaled_min": 0.0,
+    "scaled_max": 1.0,
+    "train_min_clipped": 0.0,
+    "train_max_clipped": 0.9999999999999998
+  },
+  "u6": {
+    "order": 5,
+    "label": "Bottom temperature A",
+    "unit": "\u00b0C",
+    "scaled_min": 0.0,
+    "scaled_max": 1.0,
+    "train_min_clipped": 0.0,
+    "train_max_clipped": 1.0000000000000002
+  },
+  "u7": {
+    "order": 6,
+    "label": "Bottom temperature B",
+    "unit": "\u00b0C",
+    "scaled_min": 0.0,
+    "scaled_max": 1.0,
+    "train_min_clipped": 0.0,
+    "train_max_clipped": 1.0
+  }
+}
